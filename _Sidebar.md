@@ -5,7 +5,7 @@
  [게시판 개발 스터디](2.[스프링]게시판_1주차_과제)
 
 # 2주차
- [과제](3.[스프링]게시판_2주차_과제)
+ [과제](3.[스프링]게시판_2주차_과제)<br>
  [Model, ModelMap, ModelAndView](2-1.Model,ModelAndView,ModelMap)
 
 # 3주차
