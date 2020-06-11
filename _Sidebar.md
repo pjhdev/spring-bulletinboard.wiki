@@ -6,7 +6,8 @@
 
 # 2주차
  [과제](3.[스프링]게시판_2주차_과제)<br>
- [Model, ModelMap, ModelAndView](2-1.Model,ModelAndView,ModelMap)
+ [Model, ModelMap, ModelAndView](2-1.Model,ModelAndView,ModelMap)<br>
+ [User api](User)
 
 # 3주차
  [게시판 개발 스터디](4.[스프링]게시판_3주차_과제)
